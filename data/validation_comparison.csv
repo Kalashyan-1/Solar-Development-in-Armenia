@@ -1,0 +1,8 @@
+reference,location,model_kWh_per_kWp,reference_kWh_per_kWp,error,pct_error
+SREP ground station,YerevanAgro_SREP,1459.2,1580.0,-120.8,-7.65
+SREP ground station,Talin_SREP,1609.7,1740.0,-130.3,-7.49
+SREP ground station,Hrazdan_SREP,1512.0,1700.0,-188.0,-11.06
+SREP ground station,Mets_Masrik_SREP,1444.2,1860.0,-415.8,-22.35
+PVsyst 5 MW,Gavar,1443.6,1749.2,-305.6,-17.47
+PVsyst 5 MW,Meghri,1625.5,1582.4,43.1,2.72
+PVsyst 5 MW,Dilijan,1515.2,1369.0,146.2,10.68

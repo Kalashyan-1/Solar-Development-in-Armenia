@@ -1,0 +1,27 @@
+{
+  "community": "RE",
+  "end": "20251231",
+  "parameters": [
+    "ALLSKY_SFC_SW_DWN",
+    "ALLSKY_SFC_SW_DNI",
+    "ALLSKY_SFC_SW_DIFF",
+    "CLRSKY_SFC_SW_DWN",
+    "ALLSKY_KT",
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "T2MDEW",
+    "TS",
+    "RH2M",
+    "WS2M",
+    "WS10M",
+    "WS50M",
+    "PRECTOTCORR",
+    "PRECSNOLAND",
+    "SNODP",
+    "ALLSKY_SRF_ALB",
+    "CLOUD_AMT",
+    "PS"
+  ],
+  "start": "20200101"
+}

@@ -1,0 +1,7 @@
+criterion,code,weight
+Energy yield,C1_yield,0.4264
+Resource quality,C2_clearness,0.2192
+Inter annual reliability,C3_reliability,0.1545
+Thermal advantage,C4_thermal,0.0943
+Wind cooling,C5_wind,0.0654
+Low snow risk,C6_lowsnow,0.0402
