@@ -1,4 +1,4 @@
-# Solar Siting for Armenia
+# Integrated Spatial Assessment of Photovoltaic Potential and Climate Risk for Solar Development in Armenia
 
 **Research question.** *Across Armenia's regions, cities and villages, which
 locations maximize year round photovoltaic energy generation, and when energy
@@ -26,7 +26,7 @@ Needed setup before running any of the scripts:
 ```bash
 git clone https://github.com/Kalashyan-1/Solar-Research.git
 
-cd solar/scripts
+cd Solar-Research/scripts
 
 python3.11 -m venv .venv
 
